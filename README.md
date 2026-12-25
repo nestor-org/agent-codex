@@ -1,3 +1,5 @@
+> **Nestor Fork (`nestor-org/agent-codex`)**: Public fork of `openai/codex` providing the `nestor-agent-codex` (`codex-app-server --listen stdio://`) agent runtime for Nestor. See [NESTOR.md](NESTOR.md) for build instructions, integration contract, and upstream sync policy.
+
 <p align="center"><strong>Codex CLI</strong> is a coding agent from OpenAI that runs locally on your computer.
 <p align="center">
   <img src="https://github.com/openai/codex/blob/main/.github/codex-cli-splash.png" alt="Codex CLI splash" width="80%" />

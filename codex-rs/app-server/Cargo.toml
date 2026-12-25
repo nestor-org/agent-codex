@@ -9,6 +9,10 @@ name = "codex-app-server"
 path = "src/main.rs"
 
 [[bin]]
+name = "nestor-agent-codex"
+path = "src/main.rs"
+
+[[bin]]
 name = "codex-app-server-test-notify-capture"
 path = "src/bin/notify_capture.rs"
 
